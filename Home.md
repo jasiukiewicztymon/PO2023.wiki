@@ -3,6 +3,12 @@
 > [!NOTE]  
 > Pour run le projet vous avez besoin de python.
 
+Il faut bien entendu mettre le token d'API dans un fichier `.env` au même endroit que le fichier `index.py`. Example:
+
+```env
+OPENAI_API_KEY=sk-YsDl...ez44
+```
+
 ###  Utilisation Linux
 
 Premièrement il faut ajouter les droits d'exécution sur le fichier `install.sh` et installer les dépendances:
